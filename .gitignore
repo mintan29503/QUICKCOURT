@@ -1,0 +1,34 @@
+# Node modules (root + frontend + backend)
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+ml-service/node_modules/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+ml-service/.env
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python cache (for ml-service)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode settings
+.vscode/
+
+# Build output (nếu có)
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
